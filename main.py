@@ -1,3 +1,4 @@
+import utils.session
 import os
 import chromadb
 from chromadb.config import Settings
